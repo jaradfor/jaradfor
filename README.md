@@ -1,10 +1,10 @@
 # Jarad Forristal
 
-I develop the mathematics and have contributed directly to nearly every proof across these preprints. I use Codex mainly to check arguments, look for counterexamples and construct adversarial examples. AI assistance also helped develop some arguments, run calculations and draft material.
+I work in arithmetic and algebraic geometry. I like solving conjectures and finding the more general question behind them.
 
 I introduced and direct [Universal Realization Theory](https://converge.fast/research/universal-realization-theory/), an emerging research programme about realizing data and making separate choices compatible. Start with the [topological period–index problem](https://converge.fast/research/universal-realization-theory/topological-period-index-problem/) or the [interactive programme map](https://converge.fast/research/universal-realization-theory/#map).
 
-My independent work in arithmetic and algebraic geometry asks how much geometry can be recovered from a small amount of data. Can one flow encode Frobenius at every prime? Can four derivatives of a theta divisor recognize a Jacobian?
+Can one flow encode Frobenius at every prime? Can four derivatives of a theta divisor recognize a Jacobian?
 
 [Research website](https://converge.fast/research/) · [Results by problem](https://converge.fast/research/results/) · [All preprints](https://converge.fast/research/publications/) · [Interactive experiments](https://converge.fast/research/experiments/) · [BibTeX](papers.bib)
 
@@ -60,7 +60,7 @@ At period four in dimensions seven and eight, the proposed maximum is **128**. T
 | [VI The Intrinsic & the Great Crested Shtuka](https://converge.fast/research/absolute-shtukas/intrinsic-great-crested-shtuka/) | [Theorem C · wild inertia](https://converge.fast/research/absolute-shtukas/intrinsic-great-crested-shtuka/Absolute-Shtukas-VI.pdf#page=5) | [PDF](https://converge.fast/research/absolute-shtukas/intrinsic-great-crested-shtuka/Absolute-Shtukas-VI.pdf) · [Guide](https://converge.fast/research/absolute-shtukas/intrinsic-great-crested-shtuka/Results.pdf) · [Sources](https://doi.org/10.5281/zenodo.25675290) · [Supplement](https://converge.fast/research/absolute-shtukas/intrinsic-great-crested-shtuka/Trace-powers.pdf) | [v1.0](https://doi.org/10.5281/zenodo.25675290) |
 | [VII Complete intrinsic integral realization](https://converge.fast/research/absolute-shtukas/complete-intrinsic-integral-realization/) | [Theorem B · exact absolute index](https://converge.fast/research/absolute-shtukas/complete-intrinsic-integral-realization/Absolute-Shtukas-VII.pdf#page=67) | [PDF](https://converge.fast/research/absolute-shtukas/complete-intrinsic-integral-realization/Absolute-Shtukas-VII.pdf) · [Guide](https://converge.fast/research/absolute-shtukas/complete-intrinsic-integral-realization/Start-Here.pdf) · [Sources](https://converge.fast/research/absolute-shtukas/complete-intrinsic-integral-realization/CIR-Proofs.zip) | [v1.0](https://doi.org/10.5281/zenodo.25731055) |
 
-## How to read these results
+## About the preprints
 
 These preprints await independent human review. [Authorship and review](https://converge.fast/research/about/#authorship).
 
