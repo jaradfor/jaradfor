@@ -4,7 +4,7 @@ I work in arithmetic and algebraic geometry. I like solving conjectures and find
 
 I introduced and direct [Universal Realization Theory](https://converge.fast/research/universal-realization-theory/), an emerging research programme about realizing data and making separate choices compatible. Start with the [topological period–index problem](https://converge.fast/research/universal-realization-theory/topological-period-index-problem/) or the [interactive programme map](https://converge.fast/research/universal-realization-theory/#map).
 
-Can one flow encode Frobenius at every prime? Can four derivatives of a theta divisor recognize a Jacobian?
+Can one flow encode Frobenius at every prime? Can four derivatives of a theta divisor recognize a Jacobian? Yes to both, now, how can we generalize this?
 
 [Research website](https://converge.fast/research/) · [Results by problem](https://converge.fast/research/results/) · [All preprints](https://converge.fast/research/publications/) · [Interactive experiments](https://converge.fast/research/experiments/) · [BibTeX](papers.bib)
 
