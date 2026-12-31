@@ -8,9 +8,11 @@ My independent work in arithmetic and algebraic geometry asks how much geometry 
 
 [URT source and calculations](https://github.com/jaradfor/universal-realization-theory) · [Independent papers and code](https://github.com/jaradfor/mathematical-papers) · [Absolute Shtukas companion](https://github.com/jaradfor/absolute-shtukas)
 
-## Universal Realization Theory · Volumes 0–XI
+## Universal Realization Theory · Volumes 0–XIV
 
-[All twelve preprints](https://github.com/jaradfor/universal-realization-theory/tree/main/volumes) · [Read the companion book](https://zenodo.org/records/25815526/files/01-URT-0-XI-Reader.pdf) · [Zenodo · v1.0](https://doi.org/10.5281/zenodo.25815526)
+[All fifteen preprints](https://github.com/jaradfor/universal-realization-theory/tree/main/volumes) · [218-page reader](https://converge.fast/research/universal-realization-theory/reader-0-XIV.pdf) · [Volume XIV](https://converge.fast/research/universal-realization-theory/volumes/URT-XIV.pdf) · [Zenodo · v2.0](https://doi.org/10.5281/zenodo.25824013)
+
+[Volume XIV · The universal realization theorem](https://converge.fast/research/universal-realization-theory/#universal) asks whether one can prescribe every map between a family of varieties over ℚ and every rational point on each variety. A rational point gives a constant map from every object. The proposed theorem says that the composition rules for these constants are the only extra constraints on the finite data. Author review of Volumes XII–XIV and independent review are pending.
 
 When can separate comparisons share a witness? The series begins with a finite puzzle, then moves through Brauer indices, projective homotopy types, arithmetic dependence, integral Hodge defects and finite categories. [The reading guide](https://github.com/jaradfor/universal-realization-theory) identifies conditional results and the period-four discrepancy that needs independent review.
 
