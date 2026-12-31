@@ -1,0 +1,116 @@
+cff-version: 1.2.0
+message: "Cite the individual Zenodo preprint, version and theorem number. The references identify the deposited editions."
+title: "Jarad Forristal · Mathematical research"
+authors:
+  - family-names: Forristal
+    given-names: Jarad
+url: "https://converge.fast/research/"
+references:
+  - type: unpublished
+    title: "Absolute Shtukas over Spec ℤ: A Proposed Geometric Construction"
+    authors:
+      - family-names: Forristal
+        given-names: Jarad
+    year: 2026
+    version: "1.3"
+    doi: "10.5281/zenodo.25602383"
+    url: "https://converge.fast/research/absolute-shtukas/arithmetic-descent-and-frobenius-time/"
+  - type: unpublished
+    title: "Absolute Shtukas, Vol. 2: The Arithmetic Geometry of Time"
+    authors:
+      - family-names: Forristal
+        given-names: Jarad
+    year: 2026
+    version: "1.0"
+    doi: "10.5281/zenodo.25623195"
+    url: "https://converge.fast/research/absolute-shtukas/arithmetic-geometry-of-time/"
+  - type: unpublished
+    title: "Absolute Shtukas, Vol. 3: The Integral Geometry of Motives"
+    authors:
+      - family-names: Forristal
+        given-names: Jarad
+    year: 2026
+    version: "1.0"
+    doi: "10.5281/zenodo.25625382"
+    url: "https://converge.fast/research/absolute-shtukas/integral-geometry-of-motives/"
+  - type: unpublished
+    title: "Absolute Shtukas, Vol. 4: The Arithmetic of Bad Reduction"
+    authors:
+      - family-names: Forristal
+        given-names: Jarad
+    year: 2026
+    version: "1.0"
+    doi: "10.5281/zenodo.25625385"
+    url: "https://converge.fast/research/absolute-shtukas/arithmetic-of-bad-reduction/"
+  - type: unpublished
+    title: "Absolute Shtukas, Vol. 5: The Geometry Beneath Arithmetic"
+    authors:
+      - family-names: Forristal
+        given-names: Jarad
+    year: 2026
+    version: "1.0"
+    doi: "10.5281/zenodo.25641610"
+    url: "https://converge.fast/research/absolute-shtukas/geometry-beneath-arithmetic/"
+  - type: unpublished
+    title: "Absolute Shtukas, Vol. 6: The Intrinsic"
+    authors:
+      - family-names: Forristal
+        given-names: Jarad
+    year: 2026
+    version: "1.0"
+    doi: "10.5281/zenodo.25675290"
+    url: "https://converge.fast/research/absolute-shtukas/intrinsic-great-crested-shtuka/"
+  - type: unpublished
+    title: "Absolute Shtukas, Vol. 7: Complete Intrinsic Integral Realization"
+    authors:
+      - family-names: Forristal
+        given-names: Jarad
+    year: 2026
+    version: "1.0"
+    doi: "10.5281/zenodo.25731055"
+    url: "https://converge.fast/research/absolute-shtukas/complete-intrinsic-integral-realization/"
+  - type: unpublished
+    title: "The Theta-Summand Conjecture and Extremal Addition Maps on Abelian Varieties"
+    authors:
+      - family-names: Forristal
+        given-names: Jarad
+    year: 2026
+    version: "1.0"
+    doi: "10.5281/zenodo.25779383"
+    url: "https://converge.fast/research/algebraic-geometry/theta-summand-conjecture/"
+  - type: unpublished
+    title: "A Binomial Product Formula for Normalized Addition Degrees on Abelian Varieties"
+    authors:
+      - family-names: Forristal
+        given-names: Jarad
+    year: 2026
+    version: "1.0"
+    doi: "10.5281/zenodo.25779786"
+    url: "https://converge.fast/research/algebraic-geometry/addition-degree-spectrum/"
+  - type: unpublished
+    title: "Recognizing Jacobians from the Fourth Jet at a General Point of the Theta Divisor"
+    authors:
+      - family-names: Forristal
+        given-names: Jarad
+    year: 2026
+    version: "1.0"
+    doi: "10.5281/zenodo.25779834"
+    url: "https://converge.fast/research/algebraic-geometry/schottky-problem-fourth-theta-jet/"
+  - type: unpublished
+    title: "Plane quartic twists and odd-degree points"
+    authors:
+      - family-names: Forristal
+        given-names: Jarad
+    year: 2026
+    version: "1.0"
+    doi: "10.5281/zenodo.25610703"
+    url: "https://converge.fast/research/arithmetic/plane-quartic-twists/"
+  - type: unpublished
+    title: "Sharp Topological Period–Index Bounds in Every Dimension"
+    authors:
+      - family-names: Forristal
+        given-names: Jarad
+    year: 2026
+    version: "1.0"
+    doi: "10.5281/zenodo.25815517"
+    url: "https://converge.fast/research/universal-realization-theory/topological-period-index-problem/"
