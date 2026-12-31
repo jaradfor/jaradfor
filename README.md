@@ -1,5 +1,7 @@
 # Jarad Forristal
 
+I develop the mathematics and have contributed directly to nearly every proof across these preprints. I use Codex mainly to check arguments, look for counterexamples and construct adversarial examples. AI assistance also helped develop some arguments, run calculations and draft material.
+
 I introduced and direct [Universal Realization Theory](https://converge.fast/research/universal-realization-theory/), an emerging research programme about realizing data and making separate choices compatible. Start with the [topological period–index problem](https://converge.fast/research/universal-realization-theory/topological-period-index-problem/) or the [interactive programme map](https://converge.fast/research/universal-realization-theory/#map).
 
 My independent work in arithmetic and algebraic geometry asks how much geometry can be recovered from a small amount of data. Can one flow encode Frobenius at every prime? Can four derivatives of a theta divisor recognize a Jacobian?
@@ -60,6 +62,6 @@ At period four in dimensions seven and eight, the proposed maximum is **128**. T
 
 ## How to read these results
 
-I directed the research and take responsibility for the preprints. I used ChatGPT and Codex extensively for mathematical development, proofs, programming, drafting and internal review. I checked selected steps in the geometry papers. Independent human verification is pending. [Read the full disclosure](https://converge.fast/research/about/).
+These preprints await independent human review. [Authorship and review](https://converge.fast/research/about/#authorship).
 
 My earlier work includes [research on language and machine learning](https://converge.fast/about/#publications) and [audio annotation software](https://github.com/jaradfor/frog_label).

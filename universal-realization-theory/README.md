@@ -32,4 +32,4 @@ python3 -B period_index.py 4 8
 
 The rows give 4, 32 and 128. The first calculation uses repeated gcds to keep the relevant part of each factorial. The second forms successive rational binomial coefficients of exponent 1/n and clears all their denominators. The agreement checks numerical instances of the formula. It does not verify the K-theoretic comparison, construct bundles or prove sharpness.
 
-Jarad Forristal directed this research. OpenAI ChatGPT and Codex contributed extensively to conjectures, proofs, code, writing and internal checks across the programme. The results are proposed proofs awaiting independent human verification.
+Jarad Forristal develops the mathematics and contributes directly to the proofs. He uses Codex chiefly to check arguments, look for counterexamples and construct examples that stress-test claims. AI assistance also contributed to some arguments, calculations and drafts. The preprints await independent human review.
