@@ -8,6 +8,12 @@ My independent work in arithmetic and algebraic geometry asks how much geometry 
 
 [URT source and calculations](https://github.com/jaradfor/universal-realization-theory) · [Independent papers and code](https://github.com/jaradfor/mathematical-papers) · [Absolute Shtukas companion](https://github.com/jaradfor/absolute-shtukas)
 
+## Universal Realization Theory · Volumes 0–XI
+
+[All twelve preprints](https://github.com/jaradfor/universal-realization-theory/tree/main/volumes) · [Read the companion book](https://zenodo.org/records/25815526/files/01-URT-0-XI-Reader.pdf) · [Zenodo · v1.0](https://doi.org/10.5281/zenodo.25815526)
+
+When can separate comparisons share a witness? The series begins with a finite puzzle, then moves through Brauer indices, projective homotopy types, arithmetic dependence, integral Hodge defects and finite categories. [The reading guide](https://github.com/jaradfor/universal-realization-theory) identifies conditional results and the period-four discrepancy that needs independent review.
+
 ## Sharp topological period–index bounds
 
 [Reproduce the formula in Python](universal-realization-theory/README.md) · [Download the calculation](universal-realization-theory/period_index.py)

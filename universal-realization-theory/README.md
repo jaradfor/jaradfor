@@ -4,6 +4,12 @@ Jarad Forristal · [Six questions in the programme](https://converge.fast/resear
 
 The inverse problem asks which lists of measurements can come from an object. The compatibility problem asks when separately realizable measurements can come from the same object.
 
+## Universal Realization Theory · Volumes 0–XI
+
+[All twelve preprints](https://github.com/jaradfor/universal-realization-theory/tree/main/volumes) · [Read the companion book](https://zenodo.org/records/25815526/files/01-URT-0-XI-Reader.pdf) · [Zenodo · v1.0](https://doi.org/10.5281/zenodo.25815526)
+
+When can separate comparisons share a witness? The series begins with a finite puzzle, then moves through Brauer indices, projective homotopy types, arithmetic dependence, integral Hodge defects and finite categories. [The reading guide](https://github.com/jaradfor/universal-realization-theory) identifies conditional results and the period-four discrepancy that needs independent review.
+
 ## Standalone preprint · Sharp Topological Period–Index Bounds in Every Dimension
 
 [Statement](https://converge.fast/research/universal-realization-theory/topological-period-index-problem/Sharp-Topological-Period-Index.pdf#page=1) · [Cone proof](https://converge.fast/research/universal-realization-theory/topological-period-index-problem/Sharp-Topological-Period-Index.pdf#page=4) · [Universal bound](https://converge.fast/research/universal-realization-theory/topological-period-index-problem/Sharp-Topological-Period-Index.pdf#page=7) · [Source ZIP](https://converge.fast/research/universal-realization-theory/topological-period-index-problem/Sharp-Topological-Period-Index-Source.zip) · [Zenodo](https://doi.org/10.5281/zenodo.25815517)
